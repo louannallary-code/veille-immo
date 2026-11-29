@@ -1,7 +1,7 @@
 # Rapport de la veille immo
 
 Critères : 1000 € max · 25 m² min · 2 pièces min · meublé : non · 75011
-Mis à jour le 28/11/2026.
+Mis à jour le 29/11/2026.
 
 | Agence | État | Titre de la page lue |
 |---|---|---|
@@ -14,16 +14,15 @@ Mis à jour le 28/11/2026.
 | [Lamirand (Parisloc)](https://www.parisloc.com/pl_liste.pl?ACTION=CONSULTER&FROM=ACCUEIL&PAR_PAGE=10&PAR_PAGE3=selected&ISMOBILE=non&ISMOBILE_OU_TABLETTE=non&AVAL=location&localisation=75011&localisationTitle=75011&localisationDatastate=75011---75011&TYPE_BIEN=appartement&NB_PIECE=2+p&PRIX=2&PRIX_MIN=750&PRIX_MAX=1350&SURFACE_MIN=&SURFACE_MAX=&submit=Rechercher) | ⚠️ aucune annonce repérée | Annonces Location |
 | [Fredelion](https://www.fredelion.com/fr/immobilier/location/appartement?anchor=property-list&zipcode=75011&price-max=1000&surface_area-min=25&rooms-min=2#property-list) | ⚠️ aucune annonce repérée | Louer un appartement Paris 11ème avec Fredelion |
 | [Laforêt](https://www.laforet.com/ville/location-appartement-paris-75011) | ✅ 44 annonce(s) repérée(s), dont 0 dans tes critères | Appartements à louer à Paris 11 (75011) - 4 annonces - Lafor |
-| [Citya](https://www.citya.com/annonces/location/appartement/paris-11e-75011) | ✅ 24 annonce(s) repérée(s), dont 13 dans tes critères | Location immobilière appartement : Découvrez nos offres avec |
+| [Citya](https://www.citya.com/annonces/location/appartement/paris-11e-75011) | ✅ 24 annonce(s) repérée(s), dont 12 dans tes critères | Location immobilière appartement : Découvrez nos offres avec |
 
-## Annonces en ligne qui correspondent à tes critères (13)
+## Annonces en ligne qui correspondent à tes critères (12)
 
 - [Citya · 484 € · 51.4 m² · 2 p. · Location Appartement 2 pièces 51.4m² à Aire-sur-la-Lys](https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1105463)
 - [Citya · 516 € · 67.14 m² · 2 p. · Location Appartement 2 pièces 67.14m² à Aire-sur-la-Lys](https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1123894)
 - [Citya · 599 € · 53.02 m² · 3 p. · Location Appartement 3 pièces 53.02m² à Aniche](https://www.citya.com/annonces/location/appartement/aniche-59580/1098180)
 - [Citya · 650 € · 40.92 m² · 2 p. · Location Appartement 2 pièces 40.92m² à Annœullin](https://www.citya.com/annonces/location/appartement/annoeullin-59112/1129216)
 - [Citya · 660 € · 55.65 m² · 2 p. · Location Appartement 2 pièces 55.65m² à Anzin](https://www.citya.com/annonces/location/appartement/anzin-59410/1030462)
-- [Citya · 695 € · 64.8 m² · 3 p. · Location Appartement 3 pièces 64.8m² à Armentières](https://www.citya.com/annonces/location/appartement/armentieres-59280/1030649)
 - [Citya · 827 € · 73.65 m² · 3 p. · Location Appartement 3 pièces 73.65m² à Armentières](https://www.citya.com/annonces/location/appartement/armentieres-59280/1072173)
 - [Citya · 600 € · 54.78 m² · 3 p. · Location Appartement 3 pièces 54.78m² à Aubencheul-au-Bac](https://www.citya.com/annonces/location/appartement/aubencheul-au-bac-59265/1082870)
 - [Citya · 680 € · 47.18 m² · 2 p. · Location Appartement 2 pièces 47.18m² à Bailleul](https://www.citya.com/annonces/location/appartement/bailleul-59270/1091575)
