@@ -61,7 +61,7 @@ Mis à jour le 30/11/2026.
 **Laforêt**
 - https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53020413
 - https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-3-pieces-52991703
-- https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris/appartement-2-pieces-21110955
+- https://www.laforet.com/agence-immobiliere/paris11nation/louer/paris/appartement-2-pieces-52618453
 
 **Citya**
 - https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1105463
