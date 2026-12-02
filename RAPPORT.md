@@ -1,11 +1,11 @@
 # Rapport de la veille immo
 
 Critères : 1000 € max · 25 m² min · 2 pièces min · meublé : non · 75011
-Mis à jour le 01/12/2026.
+Mis à jour le 02/12/2026.
 
 | Agence | État | Titre de la page lue |
 |---|---|---|
-| [Orpi](https://www.orpi.com/recherche?transactions%5B0%5D=rent&resultUrl=&realEstateTypes%5B0%5D=maison&realEstateTypes%5B1%5D=appartement&locations%5B0%5D%5Bvalue%5D=paris-11&locations%5B0%5D%5Blabel%5D=Paris%2011%20%2875011%29%20-%20Ville&locations%5B0%5D%5Blatitude%5D=48.86&locations%5B0%5D%5Blongitude%5D=2.38126&agency=&numbersOfRooms%5B0%5D=2&newBuild=&oldBuild=&lifeAnnuity=&maxPrice=1000&sort=date-down&layoutType=list&page=1&recentlySold=false&searchRange=) | ✅ 2 annonce(s) repérée(s), dont 0 dans tes critères | Immobilier, agences immobilières Orpi - Petites annonces imm |
+| [Orpi](https://www.orpi.com/recherche?transactions%5B0%5D=rent&resultUrl=&realEstateTypes%5B0%5D=maison&realEstateTypes%5B1%5D=appartement&locations%5B0%5D%5Bvalue%5D=paris-11&locations%5B0%5D%5Blabel%5D=Paris%2011%20%2875011%29%20-%20Ville&locations%5B0%5D%5Blatitude%5D=48.86&locations%5B0%5D%5Blongitude%5D=2.38126&agency=&numbersOfRooms%5B0%5D=2&newBuild=&oldBuild=&lifeAnnuity=&maxPrice=1000&sort=date-down&layoutType=list&page=1&recentlySold=false&searchRange=) | ✅ 3 annonce(s) repérée(s), dont 0 dans tes critères | Immobilier, agences immobilières Orpi - Petites annonces imm |
 | [Century 21](https://www.century21.fr/annonces/f/location-maison-appartement/cp-75011/s-0-/st-0-/b-0-1000/p-2/) | ✅ 1 annonce(s) repérée(s), dont 0 dans tes critères | Location maison appartement à Paris 11 (75) 2 pièce(s) - 100 |
 | [Stéphane Plaza Immobilier](https://www.stephaneplazaimmobilier.com/louer/arrondissement/paris-11e-arrondissement_75111/appartement/pieces_2/?price_max=1000) | ⚠️ aucune annonce repérée | Un instant… |
 | [Foncia](https://fr.foncia.com/location/paris-75011/appartement?nbPiece=2--&prix=--1000&advanced=) | ⚠️ aucune annonce repérée | 403 Forbidden |
@@ -20,10 +20,10 @@ Mis à jour le 01/12/2026.
 
 - [Citya · 484 € · 51.4 m² · 2 p. · Location Appartement 2 pièces 51.4m² à Aire-sur-la-Lys](https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1105463)
 - [Citya · 516 € · 67.14 m² · 2 p. · Location Appartement 2 pièces 67.14m² à Aire-sur-la-Lys](https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1123894)
+- [Citya · 516 € · 67.75 m² · 2 p. · Location Appartement 2 pièces 67.75m² à Aire-sur-la-Lys](https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1054184)
 - [Citya · 599 € · 53.02 m² · 3 p. · Location Appartement 3 pièces 53.02m² à Aniche](https://www.citya.com/annonces/location/appartement/aniche-59580/1098180)
 - [Citya · 650 € · 40.92 m² · 2 p. · Location Appartement 2 pièces 40.92m² à Annœullin](https://www.citya.com/annonces/location/appartement/annoeullin-59112/1129216)
 - [Citya · 660 € · 55.65 m² · 2 p. · Location Appartement 2 pièces 55.65m² à Anzin](https://www.citya.com/annonces/location/appartement/anzin-59410/1030462)
-- [Citya · 827 € · 73.65 m² · 3 p. · Location Appartement 3 pièces 73.65m² à Armentières](https://www.citya.com/annonces/location/appartement/armentieres-59280/1072173)
 - [Citya · 600 € · 54.78 m² · 3 p. · Location Appartement 3 pièces 54.78m² à Aubencheul-au-Bac](https://www.citya.com/annonces/location/appartement/aubencheul-au-bac-59265/1082870)
 - [Citya · 680 € · 47.18 m² · 2 p. · Location Appartement 2 pièces 47.18m² à Bailleul](https://www.citya.com/annonces/location/appartement/bailleul-59270/1091575)
 - [Citya · 395 € · 43.47 m² · 2 p. · Location Appartement 2 pièces 43.47m² à Beauvois-en-Cambrésis](https://www.citya.com/annonces/location/appartement/beauvois-en-cambresis-59157/421048)
@@ -34,6 +34,7 @@ Mis à jour le 01/12/2026.
 ## Exemples de liens repérés (pour vérifier que ce sont bien des annonces)
 
 **Orpi**
+- https://www.orpi.com/annonce-location-appartement-t2-paris-11-75011-06c753c8-1911-4971-a2e7-0cef36310e35
 - https://www.orpi.com/annonce-location-appartement-t1-paris-11-75011-c365feb6-8ef7-4041-b09c-6b961b24a8e3
 - https://www.orpi.com/annonce-location-appartement-t2-paris-11-75011-d9680870-b357-4188-bbfd-03457f414031
 
@@ -66,4 +67,4 @@ Mis à jour le 01/12/2026.
 **Citya**
 - https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1105463
 - https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1123894
-- https://www.citya.com/annonces/location/appartement/aniche-59580/1098180
+- https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1054184
