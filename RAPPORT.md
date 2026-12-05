@@ -1,7 +1,7 @@
 # Rapport de la veille immo
 
 Critères : 1000 € max · 25 m² min · 2 pièces min · meublé : non · 75011
-Mis à jour le 04/12/2026.
+Mis à jour le 05/12/2026.
 
 | Agence | État | Titre de la page lue |
 |---|---|---|
