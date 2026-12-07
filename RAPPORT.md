@@ -64,7 +64,7 @@ Mis à jour le 07/12/2026.
 **Laforêt**
 - https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-3-pieces-53048227
 - https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53048222
-- https://www.laforet.com/agence-immobiliere/boulogne-nord/louer/paris-03/appartement-4-pieces-52953094
+- https://www.laforet.com/agence-immobiliere/paris3-marais/louer/paris/appartement-2-pieces-18101961
 
 **Citya**
 - https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1105463
