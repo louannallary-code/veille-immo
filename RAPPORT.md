@@ -1,7 +1,7 @@
 # Rapport de la veille immo
 
 Critères : 1000 € max · 25 m² min · 2 pièces min · meublé : non · 75011
-Mis à jour le 12/12/2026.
+Mis à jour le 13/12/2026.
 
 | Agence | État | Titre de la page lue |
 |---|---|---|
@@ -13,7 +13,7 @@ Mis à jour le 12/12/2026.
 | [Oralia](https://oralia.fr/nos-annonces?type=rental&locations=PARIS+-+75011&max_budget=1000&area_min=25&propertyType%5B%5D=apartment&from=search) | ⚠️ aucune annonce repérée | Nos annonces - Oralia |
 | [Lamirand (Parisloc)](https://www.parisloc.com/pl_liste.pl?ACTION=CONSULTER&FROM=ACCUEIL&PAR_PAGE=10&PAR_PAGE3=selected&ISMOBILE=non&ISMOBILE_OU_TABLETTE=non&AVAL=location&localisation=75011&localisationTitle=75011&localisationDatastate=75011---75011&TYPE_BIEN=appartement&NB_PIECE=2+p&PRIX=2&PRIX_MIN=750&PRIX_MAX=1350&SURFACE_MIN=&SURFACE_MAX=&submit=Rechercher) | ⚠️ aucune annonce repérée | Annonces Location |
 | [Fredelion](https://www.fredelion.com/fr/immobilier/location/appartement?anchor=property-list&zipcode=75011&price-max=1000&surface_area-min=25&rooms-min=2#property-list) | ⚠️ aucune annonce repérée | Louer un appartement Paris 11ème avec Fredelion |
-| [Laforêt](https://www.laforet.com/ville/location-appartement-paris-75011) | ✅ 44 annonce(s) repérée(s), dont 0 dans tes critères | Appartements à louer à Paris 11 (75011) - 4 annonces - Lafor |
+| [Laforêt](https://www.laforet.com/ville/location-appartement-paris-75011) | ✅ 45 annonce(s) repérée(s), dont 0 dans tes critères | Appartements à louer à Paris 11 (75011) - 5 annonces - Lafor |
 | [Citya](https://www.citya.com/annonces/location/appartement/paris-11e-75011) | ✅ 24 annonce(s) repérée(s), dont 13 dans tes critères | Location immobilière appartement : Découvrez nos offres avec |
 
 ## Annonces en ligne qui correspondent à tes critères (13)
@@ -29,7 +29,7 @@ Mis à jour le 12/12/2026.
 - [Citya · 680 € · 47.18 m² · 2 p. · Location Appartement 2 pièces 47.18m² à Bailleul](https://www.citya.com/annonces/location/appartement/bailleul-59270/1091575)
 - [Citya · 395 € · 43.47 m² · 2 p. · Location Appartement 2 pièces 43.47m² à Beauvois-en-Cambrésis](https://www.citya.com/annonces/location/appartement/beauvois-en-cambresis-59157/421048)
 - [Citya · 840 € · 73.29 m² · 3 p. · Location Appartement 3 pièces 73.29m² à Berck](https://www.citya.com/annonces/location/appartement/berck-62600/1073114)
-- [Citya · 615 € · 42.33 m² · 2 p. · Location Appartement 2 pièces 42.33m² à Berck](https://www.citya.com/annonces/location/appartement/berck-62600/1135906)
+- [Citya · 595 € · 44.7 m² · 2 p. · Location Appartement 2 pièces 44.7m² à Berck](https://www.citya.com/annonces/location/appartement/berck-62600/1143354)
 - [Citya · 695 € · 54.8 m² · 3 p. · Location Appartement 3 pièces 54.8m² à Boulogne-sur-Mer](https://www.citya.com/annonces/location/appartement/boulogne-sur-mer-62200/1079237)
 
 ## Exemples de liens repérés (pour vérifier que ce sont bien des annonces)
@@ -60,9 +60,9 @@ Mis à jour le 12/12/2026.
 - (aucun)
 
 **Laforêt**
+- https://www.laforet.com/agence-immobiliere/paris11voltaire/louer/paris-11/appartement-2-pieces-53065001
 - https://www.laforet.com/agence-immobiliere/paris11voltaire/louer/paris-11/appartement-1-piece-53060335
 - https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53054353
-- https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-3-pieces-53048227
 
 **Citya**
 - https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1105463
