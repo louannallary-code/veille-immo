@@ -4,7 +4,7 @@
   "alerte_envoyee": false
  },
  "Foncia": {
-  "echecs": 184,
+  "echecs": 185,
   "alerte_envoyee": false
  },
  "Orpi (Urban Success)": {
@@ -36,7 +36,7 @@
   "alerte_envoyee": false
  },
  "Stéphane Plaza Immobilier": {
-  "echecs": 184,
+  "echecs": 185,
   "alerte_envoyee": false
  },
  "Citya": {
@@ -52,7 +52,7 @@
   "alerte_envoyee": false
  },
  "Oralia": {
-  "echecs": 182,
+  "echecs": 183,
   "alerte_envoyee": true
  },
  "Lamirand & Associés": {
@@ -60,7 +60,7 @@
   "alerte_envoyee": false
  },
  "Fredelion": {
-  "echecs": 182,
+  "echecs": 183,
   "alerte_envoyee": true
  },
  "Cabinet Poillot": {
@@ -80,15 +80,15 @@
   "alerte_envoyee": false
  },
  "Orpi": {
-  "echecs": 0,
+  "echecs": 1,
   "alerte_envoyee": false
  },
  "Guy Hoquet": {
-  "echecs": 182,
+  "echecs": 183,
   "alerte_envoyee": false
  },
  "Lamirand (Parisloc)": {
-  "echecs": 182,
+  "echecs": 183,
   "alerte_envoyee": false
  }
 }
