@@ -1,7 +1,7 @@
 # Rapport de la veille immo
 
 Critères : 1000 € max · 25 m² min · 2 pièces min · meublé : non · 75011
-Mis à jour le 15/12/2026.
+Mis à jour le 16/12/2026.
 
 | Agence | État | Titre de la page lue |
 |---|---|---|
@@ -9,11 +9,11 @@ Mis à jour le 15/12/2026.
 | [Century 21](https://www.century21.fr/annonces/f/location-maison-appartement/cp-75011/s-0-/st-0-/b-0-1000/p-2/) | ✅ 2 annonce(s) repérée(s), dont 0 dans tes critères | Location maison appartement à Paris 11 (75) 2 pièce(s) - 100 |
 | [Stéphane Plaza Immobilier](https://www.stephaneplazaimmobilier.com/louer/arrondissement/paris-11e-arrondissement_75111/appartement/pieces_2/?price_max=1000) | ⚠️ aucune annonce repérée | Un instant… |
 | [Foncia](https://fr.foncia.com/location/paris-75011/appartement?nbPiece=2--&prix=--1000&advanced=) | ⚠️ aucune annonce repérée | 403 Forbidden |
-| [Guy Hoquet](https://www.guy-hoquet.com/biens/result#1&p=1&f10=2&f20=paris-11e-75011_c3&f30=appartement&f40=1000&f70=2) | ⚠️ aucune annonce repérée | Biens à vendre — Résultats de recherche / Guy Hoquet |
+| [Guy Hoquet](https://www.guy-hoquet.com/biens/result#1&p=1&f10=2&f20=paris-11e-75011_c3&f30=appartement&f40=1000&f70=2) | ⚠️ aucune annonce repérée |  |
 | [Oralia](https://oralia.fr/nos-annonces?type=rental&locations=PARIS+-+75011&max_budget=1000&area_min=25&propertyType%5B%5D=apartment&from=search) | ⚠️ aucune annonce repérée | Nos annonces - Oralia |
 | [Lamirand (Parisloc)](https://www.parisloc.com/pl_liste.pl?ACTION=CONSULTER&FROM=ACCUEIL&PAR_PAGE=10&PAR_PAGE3=selected&ISMOBILE=non&ISMOBILE_OU_TABLETTE=non&AVAL=location&localisation=75011&localisationTitle=75011&localisationDatastate=75011---75011&TYPE_BIEN=appartement&NB_PIECE=2+p&PRIX=2&PRIX_MIN=750&PRIX_MAX=1350&SURFACE_MIN=&SURFACE_MAX=&submit=Rechercher) | ⚠️ aucune annonce repérée | Annonces Location |
 | [Fredelion](https://www.fredelion.com/fr/immobilier/location/appartement?anchor=property-list&zipcode=75011&price-max=1000&surface_area-min=25&rooms-min=2#property-list) | ⚠️ aucune annonce repérée | Louer un appartement Paris 11ème avec Fredelion |
-| [Laforêt](https://www.laforet.com/ville/location-appartement-paris-75011) | ✅ 46 annonce(s) repérée(s), dont 0 dans tes critères | Appartements à louer à Paris 11 (75011) - 6 annonces - Lafor |
+| [Laforêt](https://www.laforet.com/ville/location-appartement-paris-75011) | ✅ 45 annonce(s) repérée(s), dont 0 dans tes critères | Appartements à louer à Paris 11 (75011) - 5 annonces - Lafor |
 | [Citya](https://www.citya.com/annonces/location/appartement/paris-11e-75011) | ✅ 24 annonce(s) repérée(s), dont 13 dans tes critères | Location immobilière appartement : Découvrez nos offres avec |
 
 ## Annonces en ligne qui correspondent à tes critères (13)
@@ -35,8 +35,8 @@ Mis à jour le 15/12/2026.
 ## Exemples de liens repérés (pour vérifier que ce sont bien des annonces)
 
 **Orpi**
-- https://www.orpi.com/annonce-location-appartement-t2-paris-11-75011-06c753c8-1911-4971-a2e7-0cef36310e35
 - https://www.orpi.com/annonce-location-appartement-t1-paris-11-75011-c365feb6-8ef7-4041-b09c-6b961b24a8e3
+- https://www.orpi.com/annonce-location-appartement-t1-paris-11-75011-186ce68e-187a-41ef-9bd7-7444a2f3873c
 
 **Century 21**
 - https://www.century21.fr/projet-immobilier?localisation=39290&filtre=rent&budget=0,1000&type=maison,appartement&pieces=2
@@ -61,9 +61,9 @@ Mis à jour le 15/12/2026.
 - (aucun)
 
 **Laforêt**
-- https://www.laforet.com/agence-immobiliere/paris11voltaire/louer/paris-11/appartement-2-pieces-53068429
-- https://www.laforet.com/agence-immobiliere/paris11voltaire/louer/paris-11/appartement-1-piece-53060335
-- https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53054353
+- https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53069658
+- https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53069656
+- https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-3-pieces-53069651
 
 **Citya**
 - https://www.citya.com/annonces/location/appartement/aire-sur-la-lys-62120/1105463
