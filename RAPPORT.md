@@ -62,7 +62,7 @@ Mis à jour le 21/12/2026.
 - (aucun)
 
 **Laforêt**
-- https://www.laforet.com/agence-immobiliere/paris11stambroise/louer/paris-11/appartement-1-piece-53073891
+- https://www.laforet.com/agence-immobiliere/paris18julesjoffrin/louer/paris-11/appartement-1-piece-53077012
 - https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53069658
 - https://www.laforet.com/agence-immobiliere/paris11parmentier/louer/paris-11/appartement-2-pieces-53069656
 
