@@ -103,6 +103,7 @@
   "https://www.laforet.com/agence-immobiliere/paris11voltaire/louer/paris-11/appartement-2-pieces-53068429",
   "https://www.laforet.com/agence-immobiliere/paris12garedelyon/louer/paris-12/appartement-3-pieces-53059631",
   "https://www.laforet.com/agence-immobiliere/paris12garedelyon/louer/paris/appartement-1-piece-53038760",
+  "https://www.laforet.com/agence-immobiliere/paris12garedelyon/louer/paris/appartement-1-piece-53063290",
   "https://www.laforet.com/agence-immobiliere/paris12garedelyon/louer/paris/appartement-2-pieces-53058705",
   "https://www.laforet.com/agence-immobiliere/paris12nation/louer/paris-11/appartement-1-piece-21736437",
   "https://www.laforet.com/agence-immobiliere/paris12nation/louer/paris-11/appartement-1-piece-53079577",
@@ -202,6 +203,7 @@
   "https://www.laforet.com/agence-immobiliere/pre-saint-gervais/louer/le-pre-saint-gervais/appartement-1-piece-52725963",
   "https://www.laforet.com/agence-immobiliere/pre-saint-gervais/louer/le-pre-saint-gervais/appartement-2-pieces-53008690",
   "https://www.laforet.com/agence-immobiliere/pre-saint-gervais/louer/les-lilas/appartement-2-pieces-21584489",
+  "https://www.laforet.com/agence-immobiliere/pre-saint-gervais/louer/les-lilas/appartement-2-pieces-53077596",
   "https://www.laforet.com/agence-immobiliere/pre-saint-gervais/louer/pantin/appartement-1-piece-53000648",
   "https://www.laforet.com/agence-immobiliere/romainville/louer/romainville/appartement-3-pieces-22550234",
   "https://www.laforet.com/agence-immobiliere/sevres/louer/paris-03/appartement-1-piece-53008059"
@@ -361,5 +363,15 @@
   "https://www.century21.fr/trouver_logement/detail/17218240328",
   "https://www.century21.fr/trouver_logement/detail/17231273278",
   "https://www.century21.fr/trouver_logement/detail/17231941843"
+ ],
+ "Stéphane Plaza Immobilier": [
+  "https://www.stephaneplazaimmobilier.com/louer/14017-appartement-3-pieces-levallois-perret-la28046",
+  "https://www.stephaneplazaimmobilier.com/louer/14144-appartement-2-pieces-vanves-la19510",
+  "https://www.stephaneplazaimmobilier.com/louer/14145-appartement-5-pieces-vanves-la19520",
+  "https://www.stephaneplazaimmobilier.com/louer/14147-appartement-4-pieces-issy-les-moulineaux-la19512",
+  "https://www.stephaneplazaimmobilier.com/louer/14393-appartement-3-pieces-issy-les-moulineaux-la12442",
+  "https://www.stephaneplazaimmobilier.com/louer/14551-appartement-3-pieces-vanves-la112700",
+  "https://www.stephaneplazaimmobilier.com/louer/15090-appartement-2-pieces-vanves-la112715",
+  "https://www.stephaneplazaimmobilier.com/recherche?v=rent&type=apartment&t=municipality&at=Paris+11e+Arrondissement&c=2.3816%2C48.8601&rooms=2"
  ]
 }
