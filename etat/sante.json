@@ -4,7 +4,7 @@
   "alerte_envoyee": false
  },
  "Foncia": {
-  "echecs": 320,
+  "echecs": 321,
   "alerte_envoyee": false
  },
  "Orpi (Urban Success)": {
@@ -60,7 +60,7 @@
   "alerte_envoyee": false
  },
  "Fredelion": {
-  "echecs": 318,
+  "echecs": 319,
   "alerte_envoyee": true
  },
  "Cabinet Poillot": {
@@ -80,15 +80,15 @@
   "alerte_envoyee": false
  },
  "Orpi": {
-  "echecs": 0,
+  "echecs": 1,
   "alerte_envoyee": false
  },
  "Guy Hoquet": {
-  "echecs": 318,
+  "echecs": 319,
   "alerte_envoyee": false
  },
  "Lamirand (Parisloc)": {
-  "echecs": 318,
+  "echecs": 319,
   "alerte_envoyee": false
  }
 }

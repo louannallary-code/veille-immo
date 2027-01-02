@@ -1,22 +1,22 @@
 # Rapport de la veille immo
 
 Critères : 1000 € max · 25 m² min · 2 pièces min · meublé : non · 75011
-Mis à jour le 01/01/2027.
+Mis à jour le 02/01/2027.
 
 | Agence | État | Titre de la page lue |
 |---|---|---|
-| [Orpi](https://www.orpi.com/recherche?transactions%5B0%5D=rent&resultUrl=&realEstateTypes%5B0%5D=maison&realEstateTypes%5B1%5D=appartement&locations%5B0%5D%5Bvalue%5D=paris-11&locations%5B0%5D%5Blabel%5D=Paris%2011%20%2875011%29%20-%20Ville&locations%5B0%5D%5Blatitude%5D=48.86&locations%5B0%5D%5Blongitude%5D=2.38126&agency=&numbersOfRooms%5B0%5D=2&newBuild=&oldBuild=&lifeAnnuity=&maxPrice=1000&sort=date-down&layoutType=list&page=1&recentlySold=false&searchRange=) | ✅ 1 annonce(s) repérée(s), dont 0 dans tes critères | Immobilier, agences immobilières Orpi - Petites annonces imm |
+| [Orpi](https://www.orpi.com/recherche?transactions%5B0%5D=rent&resultUrl=&realEstateTypes%5B0%5D=maison&realEstateTypes%5B1%5D=appartement&locations%5B0%5D%5Bvalue%5D=paris-11&locations%5B0%5D%5Blabel%5D=Paris%2011%20%2875011%29%20-%20Ville&locations%5B0%5D%5Blatitude%5D=48.86&locations%5B0%5D%5Blongitude%5D=2.38126&agency=&numbersOfRooms%5B0%5D=2&newBuild=&oldBuild=&lifeAnnuity=&maxPrice=1000&sort=date-down&layoutType=list&page=1&recentlySold=false&searchRange=) | ⚠️ aucune annonce repérée | Immobilier, agences immobilières Orpi - Petites annonces imm |
 | [Century 21](https://www.century21.fr/annonces/f/location-maison-appartement/cp-75011/s-0-/st-0-/b-0-1000/p-2/) | ✅ 4 annonce(s) repérée(s), dont 0 dans tes critères | Location maison appartement à Paris 11 (75) 2 pièce(s) - 100 |
 | [Stéphane Plaza Immobilier](https://www.stephaneplazaimmobilier.com/louer/arrondissement/paris-11e-arrondissement_75111/appartement/pieces_2/?price_max=1000) | ✅ 11 annonce(s) repérée(s), dont 0 dans tes critères | Achat et location immobilier en France / Stéphane Plaza Immo |
 | [Foncia](https://fr.foncia.com/location/paris-75011/appartement?nbPiece=2--&prix=--1000&advanced=) | ⚠️ aucune annonce repérée | 403 Forbidden |
 | [Guy Hoquet](https://www.guy-hoquet.com/biens/result#1&p=1&f10=2&f20=paris-11e-75011_c3&f30=appartement&f40=1000&f70=2) | ⚠️ aucune annonce repérée | Biens à vendre — Résultats de recherche / Guy Hoquet |
-| [Oralia](https://oralia.fr/nos-annonces?type=rental&locations=PARIS+-+75011&max_budget=1000&area_min=25&propertyType%5B%5D=apartment&from=search) | ✅ 389 annonce(s) repérée(s), dont 324 dans tes critères | Nos annonces - Oralia |
+| [Oralia](https://oralia.fr/nos-annonces?type=rental&locations=PARIS+-+75011&max_budget=1000&area_min=25&propertyType%5B%5D=apartment&from=search) | ✅ 388 annonce(s) repérée(s), dont 323 dans tes critères | Nos annonces - Oralia |
 | [Lamirand (Parisloc)](https://www.parisloc.com/pl_liste.pl?ACTION=CONSULTER&FROM=ACCUEIL&PAR_PAGE=10&PAR_PAGE3=selected&ISMOBILE=non&ISMOBILE_OU_TABLETTE=non&AVAL=location&localisation=75011&localisationTitle=75011&localisationDatastate=75011---75011&TYPE_BIEN=appartement&NB_PIECE=2+p&PRIX=2&PRIX_MIN=750&PRIX_MAX=1350&SURFACE_MIN=&SURFACE_MAX=&submit=Rechercher) | ⚠️ aucune annonce repérée | Annonces Location |
 | [Fredelion](https://www.fredelion.com/fr/immobilier/location/appartement?anchor=property-list&zipcode=75011&price-max=1000&surface_area-min=25&rooms-min=2#property-list) | ⚠️ aucune annonce repérée | Louer un appartement Paris 11ème avec Fredelion |
 | [Laforêt](https://www.laforet.com/ville/location-appartement-paris-75011) | ✅ 44 annonce(s) repérée(s), dont 0 dans tes critères | Appartements à louer à Paris 11 (75011) - 4 annonces - Lafor |
 | [Citya](https://www.citya.com/annonces/location/appartement/paris-11e-75011) | ✅ 24 annonce(s) repérée(s), dont 13 dans tes critères | Location immobilière appartement : Découvrez nos offres avec |
 
-## Annonces en ligne qui correspondent à tes critères (337)
+## Annonces en ligne qui correspondent à tes critères (336)
 
 - [Oralia · 365 € · 53 m² · 2 p. · 365 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/loire-42/st-symphorien-de-lay-42470/appartement-st-symphorien-de-lay-42470-fl0923159)
 - [Oralia · 615 € · 89 m² · 615 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/st-jean-la-bussiere-69550/appartement-st-jean-la-bussiere-69550-fl0918511)
@@ -44,16 +44,16 @@ Mis à jour le 01/01/2027.
 - [Oralia · 720 € · 80 m² · 3 p. · 720 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/st-julien-sur-bibost-69690/appartement-st-julien-sur-bibost-69690-fl0918605)
 - [Oralia · 420 € · 39 m² · 2 p. · 420 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/regnie-durette-69430/appartement-regnie-durette-69430-fl0927733)
 - [Oralia · 420 € · 39 m² · 2 p. · 420 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/regnie-durette-69430/appartement-regnie-durette-69430-pon74270002-928)
-- [Oralia · 618 € · 76 m² · 4 p. · 618 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/loire-42/saint-etienne-42000/appartement-saint-etienne-42000-gig41960012-922)
 - [Oralia · 420 € · 47 m² · 2 p. · 420 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/loire-42/saint-etienne-42000/appartement-saint-etienne-42000-gig41960010-922)
 - [Oralia · 515 € · 66 m² · 3 p. · 515 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/loire-42/saint-etienne-42000/appartement-saint-etienne-42000-gig41960011-922)
+- [Oralia · 618 € · 76 m² · 4 p. · 618 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/loire-42/saint-etienne-42000/appartement-saint-etienne-42000-gig41960012-922)
 - [Oralia · 510 € · 62 m² · 4 p. · 510 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/courzieu-69690/appartement-courzieu-69690-fl0917724)
 - [Oralia · 710 € · 59 m² · 3 p. · 710 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/l-arbresle-69210/appartement-l-arbresle-69210-fl0917445)
 - [Oralia · 457 € · 40 m² · 2 p. · 457 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/l-arbresle-69210/appartement-l-arbresle-69210-fl0924081)
 - [Oralia · 715 € · 44 m² · 3 p. · 715 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/l-arbresle-69210/appartement-l-arbresle-69210-fl0918497)
 - [Oralia · 677 € · 47 m² · 2 p. · 677 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/l-arbresle-69210/appartement-l-arbresle-69210-fl0918840)
-- [Oralia · 799 € · 68 m² · 4 p. · 799 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-fl0927139)
 - [Oralia · 799 € · 68 m² · 4 p. · 799 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-pon20380017-928)
+- [Oralia · 799 € · 68 m² · 4 p. · 799 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-fl0927139)
 - [Oralia · 800 € · 48 m² · 2 p. · 800 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-fl0928266)
 - [Oralia · 945 € · 48 m² · 2 p. · 945 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-pon04090029-928)
 - [Oralia · 895 € · 81 m² · 4 p. · 895 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-fl0941820)
@@ -81,8 +81,8 @@ Mis à jour le 01/01/2027.
 - [Oralia · 745 € · 67 m² · 3 p. · 745 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-pon20340364-928)
 - [Oralia · 745 € · 67 m² · 3 p. · 745 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-fl0928550)
 - [Oralia · 640 € · 46 m² · 2 p. · 640 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-fl0949862)
-- [Oralia · 636 € · 63 m² · 4 p. · 636 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-pon80160008-928)
 - [Oralia · 698 € · 63 m² · 4 p. · 698 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-pon80160005-928)
+- [Oralia · 636 € · 63 m² · 4 p. · 636 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-pon80160008-928)
 - [Oralia · 619 € · 57 m² · 3 p. · 619 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-pon20250112-928)
 - [Oralia · 619 € · 57 m² · 3 p. · 619 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villefranche-sur-saone-69400/appartement-villefranche-sur-saone-69400-fl0928517)
 - [Oralia · 655 € · 41 m² · 2 p. · 655 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/anse-69480/appartement-anse-69480-pon04360062-928)
@@ -128,7 +128,6 @@ Mis à jour le 01/01/2027.
 - [Oralia · 699 € · 47 m² · 2 p. · 699 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villeurbanne-69100/appartement-villeurbanne-69100-bag59400011-916)
 - [Oralia · 790 € · 65 m² · 2 p. · 790 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/villeurbanne-69100/appartement-villeurbanne-69100-ros60720036-925)
 - [Oralia · 899 € · 86 m² · 4 p. · 899 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/solaize-69360/appartement-solaize-69360-sog22080001-902)
-- [Oralia · 731 € · 43 m² · 2 p. · 731 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/lyon-69008/appartement-lyon-69008-ros66520006-925)
 - [Oralia · 994 € · 61 m² · 2 p. · 994 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/lyon-69008/appartement-lyon-69008-fl0911564)
 - [Oralia · 855 € · 61 m² · 3 p. · 855 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/bron-69500/appartement-bron-69500-ros08020166-925)
 - [Oralia · 986 € · 67 m² · 3 p. · 986 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/rhone-69/vaulx-en-velin-69120/appartement-vaulx-en-velin-69120-fl0942820)
@@ -145,9 +144,9 @@ Mis à jour le 01/01/2027.
 - [Oralia · 580 € · 31 m² · 2 p. · 580 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0902768)
 - [Oralia · 775 € · 45 m² · 775 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/bordeaux-33300/appartement-bordeaux-33300-fl0912508)
 - [Oralia · 870 € · 83 m² · 4 p. · 870 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0903947)
-- [Oralia · 915 € · 81 m² · 4 p. · 915 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/le-bouscat-33110/appartement-le-bouscat-33110-lap57640428-915)
 - [Oralia · 900 € · 81 m² · 4 p. · 900 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/le-bouscat-33110/appartement-le-bouscat-33110-fl0930751)
-- [Oralia · 962 € · 65 m² · 3 p. · 962 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/bordeaux-33100/appartement-bordeaux-33100-fl0947108)
+- [Oralia · 915 € · 81 m² · 4 p. · 915 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/le-bouscat-33110/appartement-le-bouscat-33110-lap57640428-915)
+- [Oralia · 961 € · 65 m² · 3 p. · 961 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/bordeaux-33100/appartement-bordeaux-33100-fl0947108)
 - [Oralia · 994 € · 90 m² · 3 p. · 994 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0950568)
 - [Oralia · 915 € · 67 m² · 3 p. · 915 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/bordeaux-33100/appartement-bordeaux-33100-lap10410091-915)
 - [Oralia · 770 € · 54 m² · 3 p. · 770 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0902760)
@@ -182,7 +181,7 @@ Mis à jour le 01/01/2027.
 - [Oralia · 800 € · 31 m² · 2 p. · 800 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/bordeaux-33800/appartement-bordeaux-33800-fl0951970)
 - [Oralia · 698 € · 60 m² · 3 p. · 698 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0925070)
 - [Oralia · 631 € · 51 m² · 2 p. · 631 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0915064)
-- [Oralia · 985 € · 74 m² · 3 p. · 985 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/bordeaux-33200/appartement-bordeaux-33200-fl0930985)
+- [Oralia · 984 € · 74 m² · 3 p. · 984 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/nouvelle-aquitaine/gironde-33/bordeaux-33200/appartement-bordeaux-33200-fl0930985)
 - [Oralia · 500 € · 35 m² · 2 p. · 500 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0902340)
 - [Oralia · 965 € · 78 m² · 4 p. · 965 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0925034)
 - [Oralia · 750 € · 44 m² · 2 p. · 750 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/bourgogne-franche-comte/cote-d-or-21/dijon-21000/appartement-dijon-21000-fl0923933)
@@ -207,8 +206,8 @@ Mis à jour le 01/01/2027.
 - [Oralia · 699 € · 46 m² · 2 p. · 699 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fl0932206)
 - [Oralia · 704 € · 46 m² · 2 p. · 704 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fau02170129-921)
 - [Oralia · 626 € · 48 m² · 2 p. · 626 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fau02170201-921)
-- [Oralia · 704 € · 46 m² · 2 p. · 704 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fl0931925)
 - [Oralia · 626 € · 48 m² · 2 p. · 626 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fl0933274)
+- [Oralia · 704 € · 46 m² · 2 p. · 704 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fl0931925)
 - [Oralia · 862 € · 53 m² · 3 p. · 862 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fau60870057-921)
 - [Oralia · 463 € · 31 m² · 2 p. · 463 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fl0926335)
 - [Oralia · 463 € · 31 m² · 2 p. · 463 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-gig01500029-922)
@@ -255,8 +254,8 @@ Mis à jour le 01/01/2027.
 - [Oralia · 755 € · 71 m² · 4 p. · 755 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/echirolles-38130/appartement-echirolles-38130-fl0926711)
 - [Oralia · 700 € · 47 m² · 2 p. · 700 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-fl0947344)
 - [Oralia · 850 € · 68 m² · 4 p. · 850 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38100/appartement-grenoble-38100-fl0942609)
-- [Oralia · 944 € · 68 m² · 3 p. · 944 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-gig26080125-922)
 - [Oralia · 944 € · 68 m² · 3 p. · 944 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38100/appartement-grenoble-38100-fl0926829)
+- [Oralia · 944 € · 68 m² · 3 p. · 944 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38000/appartement-grenoble-38000-gig26080125-922)
 - [Oralia · 696 € · 46 m² · 2 p. · 696 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38100/appartement-grenoble-38100-fau50790083-921)
 - [Oralia · 696 € · 46 m² · 2 p. · 696 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38100/appartement-grenoble-38100-fl0933412)
 - [Oralia · 893 € · 63 m² · 3 p. · 893 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/auvergne-rhone-alpes/isere-38/grenoble-38100/appartement-grenoble-38100-ivi06490168-950)
@@ -281,8 +280,8 @@ Mis à jour le 01/01/2027.
 - [Oralia · 645 € · 39 m² · 2 p. · 645 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/grabels-34790/appartement-grabels-34790-fl0912790)
 - [Oralia · 665 € · 36 m² · 2 p. · 665 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34090/appartement-montpellier-34090-fl0950146)
 - [Oralia · 945 € · 63 m² · 3 p. · 945 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34090/appartement-montpellier-34090-fl0946834)
-- [Oralia · 640 € · 43 m² · 2 p. · 640 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34090/appartement-montpellier-34090-fl0947257)
 - [Oralia · 646 € · 43 m² · 2 p. · 646 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34090/appartement-montpellier-34090-fl0942881)
+- [Oralia · 640 € · 43 m² · 2 p. · 640 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34090/appartement-montpellier-34090-fl0947257)
 - [Oralia · 724 € · 44 m² · 2 p. · 724 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34080/appartement-montpellier-34080-fl0925759)
 - [Oralia · 560 € · 32 m² · 560 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34080/appartement-montpellier-34080-fl0942625)
 - [Oralia · 980 € · 76 m² · 3 p. · 980 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34090/appartement-montpellier-34090-fl0950575)
@@ -317,8 +316,8 @@ Mis à jour le 01/01/2027.
 - [Oralia · 775 € · 40 m² · 2 p. · 775 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34070/appartement-montpellier-34070-fl0925716)
 - [Oralia · 675 € · 34 m² · 2 p. · 675 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34000/appartement-montpellier-34000-fl0950250)
 - [Oralia · 690 € · 42 m² · 2 p. · 690 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34070/appartement-montpellier-34070-fl0925646)
-- [Oralia · 980 € · 61 m² · 3 p. · 980 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34000/appartement-montpellier-34000-fl0950786)
 - [Oralia · 795 € · 43 m² · 2 p. · 795 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34000/appartement-montpellier-34000-fl0950822)
+- [Oralia · 980 € · 61 m² · 3 p. · 980 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34000/appartement-montpellier-34000-fl0950786)
 - [Oralia · 690 € · 35 m² · 2 p. · 690 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34000/appartement-montpellier-34000-fl0950692)
 - [Oralia · 690 € · 33 m² · 2 p. · 690 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34070/appartement-montpellier-34070-fl0950301)
 - [Oralia · 750 € · 46 m² · 2 p. · 750 € par mois / CC](https://oralia.fr/location/nos-biens-a-louer/occitanie/herault-34/montpellier-34070/appartement-montpellier-34070-fl0924295)
@@ -359,7 +358,7 @@ Mis à jour le 01/01/2027.
 ## Exemples de liens repérés (pour vérifier que ce sont bien des annonces)
 
 **Orpi**
-- https://www.orpi.com/annonce-location-appartement-t2-paris-11-75011-06c753c8-1911-4971-a2e7-0cef36310e35
+- (aucun)
 
 **Century 21**
 - https://www.century21.fr/projet-immobilier?localisation=39290&filtre=rent&budget=0,1000&type=maison,appartement&pieces=2
